@@ -1,0 +1,16 @@
+{
+  "name": "discord-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "build": "npm run install:all && npm run build:client && npm run build:server",
+    "start": "cd server && npm start",
+    "dev": "echo \"Run 'npm run dev' in both client/ and server/ separately\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
